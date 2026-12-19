@@ -1,6 +1,7 @@
-from fastapi import FastAPI, HTTPException
-from sentry_sdk.envelope import Item
+from fastapi import FastAPI
+from app.routes.issues import router as issues_router
 
 app = FastAPI()
+app.include_router(issues_router)
 
 
